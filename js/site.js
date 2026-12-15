@@ -1,7 +1,7 @@
 // Twinzone: enlace de la Mac App Store y aparición suave.
-// Cuando la app esté publicada, pega aquí el enlace de la tienda.
+// Enlace de la Mac App Store.
 (function () {
-  var MAC = '';   // https://apps.apple.com/app/id0000000000
+  var MAC = 'https://apps.apple.com/app/id6839411952';   // Mac App Store (a la venta desde dic 2026)
   document.querySelectorAll('[data-store="mac"]').forEach(function (a) {
     if (MAC) { a.href = MAC; a.target = '_blank'; a.rel = 'noopener'; }
     else { a.setAttribute('aria-disabled', 'true'); a.removeAttribute('href'); }
